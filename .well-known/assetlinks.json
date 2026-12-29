@@ -1,0 +1,4 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {"namespace": "android_app", "package_name": "nl.tvcboskai.boskai", "sha256_cert_fingerprints": ["BD:99:A4:4A:6E:A5:B2:DE:D4:4F:3A:C8:28:D3:AF:A8:BB:E7:D8:E3:DA:C5:24:12:56:72:E3:34:EC:8A:DB:E8"]}
+}]
